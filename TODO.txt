@@ -1,0 +1,21 @@
+Todolist
+- OK Crear el entorno virtual
+- OK Instalar Django
+- Base pages / templates
+    - OK Create app para paginas
+    - OK Create base templates
+    - OK Create from pages
+    - OK Cretae about 
+- Autentication
+    - OK Modelo para perfil de usuario
+    - Create login page
+    - Create signup page
+    - Create logout page
+- Dashboard
+- Create new students
+- Change an delete leads
+- convert leads to clientes
+- Chane and delete clientes
+- Implemente solution for teams
+- Implemnet a payment solucion / Montly recurrin payments
+ 

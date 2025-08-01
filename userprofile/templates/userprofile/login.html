@@ -1,0 +1,59 @@
+{% extends 'core/base.html' %}
+{% load widget_tweaks %}
+
+{% block title %} Iniciar sesión {% endblock %}
+
+{% block content %}
+<div class="login">
+    <div class="hero is-info">
+        <div class="hero-body has-text-centered">
+            <h1 class="title">Iniciar sesión</h1>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-4 is-offset-4">
+
+                    {% if form.errors %}
+                        <div class="notification is-danger is-light">
+                            <strong>Usuario o contraseña incorrectos.</strong>
+                        </div>
+                    {% else %}
+                        <p class="is-size-5 mb-5">
+                            Ingrese sus credenciales para continuar
+                        </p>
+                    {% endif %}
+
+                    <form method="post" action="">
+                        {% csrf_token %}
+
+                        <div class="field">
+                            <label class="label">Usuario</label>
+                            {% render_field form.username class="input" placeholder="Nombre de usuario" %}
+                        </div>
+
+                        <div class="field">
+                            <label class="label">Contraseña</label>
+                            {% render_field form.password class="input" placeholder="Contraseña" %}
+                        </div>
+
+                        <div class="field mt-4">
+                            <div class="control">
+                                <button class="button is-primary is-fullwidth">Ingresar</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <hr>
+                    <p class="has-text-centered">
+                        ¿No tienes cuenta? <a href="{% url 'register' %}">Regístrate aquí</a>
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

@@ -1,0 +1,9 @@
+from django import forms
+from django.contrib.auth.forms import UserCreationForm
+from .models import CustomUser
+
+class RegistroForm(UserCreationForm):
+    class Meta:
+        model = CustomUser
+        fields = ['username', 'email', 'nombre', 'paterno', 'materno', 'celular', 'password1', 'password2']
+
